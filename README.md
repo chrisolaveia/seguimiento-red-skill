@@ -1,6 +1,6 @@
 # seguimiento-red · Skill de seguimiento para tu red
 
-> BORRADOR PRIVADO 12/13/2026. No publicado.
+> Versión 1 (diciembre 2026)
 
 Un asistente que lleva tu seguimiento de prospectos y directos en una hoja de Google y cada mañana te manda **a ti** la lista de a quién escribir, con un mensaje sugerido y un enlace para abrir el chat.
 
