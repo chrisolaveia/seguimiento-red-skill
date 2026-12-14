@@ -1,0 +1,19 @@
+# Copia a config.yaml y completa. NUNCA subas config.yaml.
+zona_horaria: America/Santiago
+hoja_id: "ID_DE_TU_HOJA"            # de la URL de tu hoja
+credencial_google: "ruta/a/credencial.json"
+duenio:
+  canal: whatsapp                    # whatsapp | telegram | chat
+  destino: "TU_CHAT_PRIVADO"         # tu propio chat, nadie más
+grupos_permitidos: []                # opcional
+entrega:
+  preparar: "08:50"
+  ventana_inicio: "09:15"
+  ventana_fin: "09:44"
+  no_repetir_minuto_dias: 7
+cadencia_sin_respuesta_dias: [2, 5, 14]
+reactivar_dias: 30
+directos_primeros_dias: 7
+avisos:
+  canal: telegram
+  destino: "TU_CHAT_DE_AVISOS"
