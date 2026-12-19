@@ -1,5 +1,8 @@
 # seguimiento-red · Skill de seguimiento para tu red
 
+**[🏆 GEN GAMES · Abre aquí las diez herramientas y tu agenda privada](gen-games/)**
+Para las ocho misiones, usa el kit independiente del enlace. Puedes empezar desde el chat, sin configurar WhatsApp ni seguir la instalación avanzada de esta página.
+
 > Versión 1 (diciembre 2026)
 
 Un asistente que lleva tu seguimiento de prospectos y directos en una hoja de Google y cada mañana te manda **a ti** la lista de a quién escribir, con un mensaje sugerido y un enlace para abrir el chat.
